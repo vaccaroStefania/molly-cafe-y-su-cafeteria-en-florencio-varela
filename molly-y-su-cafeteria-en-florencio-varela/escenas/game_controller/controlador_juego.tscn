@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://t5x12107s51x"]
+
+[ext_resource type="PackedScene" uid="uid://oau47xssaaah" path="res://escenas/zonas/escena_entrada/escena-entrada.tscn" id="1_4eiad"]
+[ext_resource type="PackedScene" uid="uid://dvnwg502rpabl" path="res://escenas/zonas/escena_postre/escena_postre.tscn" id="1_gdej7"]
+[ext_resource type="Script" uid="uid://nfcirdkcg7rn" path="res://escenas/game_controller/controlador_juego.gd" id="1_rnrb4"]
+[ext_resource type="PackedScene" uid="uid://bqufwjxjwa4j" path="res://escenas/ui/ui.tscn" id="2_dwthw"]
+[ext_resource type="PackedScene" uid="uid://7fho403oq4y6" path="res://escenas/zonas/escena_barista/escena_barista.tscn" id="2_rnrb4"]
+[ext_resource type="PackedScene" uid="uid://ddpwjusk2mdkl" path="res://escenas/estaciones/escenas_cafetera/escena_cafetera_general.tscn" id="5_oagas"]
+[ext_resource type="PackedScene" uid="uid://bk85fw8xn3k38" path="res://datos/cliente/cliente.tscn" id="7_hmfv1"]
+
+[node name="controlador_juego" type="Node2D" unique_id=2093818190]
+script = ExtResource("1_rnrb4")
+escena_cliente = ExtResource("7_hmfv1")
+
+[node name="zonas" type="Node2D" parent="." unique_id=1440517622]
+
+[node name="escena_entrada" parent="zonas" unique_id=44766723 instance=ExtResource("1_4eiad")]
+
+[node name="escena_barista" parent="zonas" unique_id=1495247837 instance=ExtResource("2_rnrb4")]
+
+[node name="escena_postre" parent="zonas" unique_id=2057705259 instance=ExtResource("1_gdej7")]
+
+[node name="estaciones-barista" type="Node2D" parent="." unique_id=1926209623]
+position = Vector2(645, 372)
+
+[node name="escena_cafetera_general" parent="estaciones-barista" unique_id=651797870 instance=ExtResource("5_oagas")]
+visible = false
+
+[node name="ui" parent="." unique_id=1229569857 instance=ExtResource("2_dwthw")]
+
+[node name="puntos_cliente" type="Node2D" parent="." unique_id=1878288551]
+metadata/_edit_lock_ = true
+
+[node name="a" type="Marker2D" parent="puntos_cliente" unique_id=198459658]
+position = Vector2(-216, 452)
+
+[node name="b" type="Marker2D" parent="puntos_cliente" unique_id=400852758]
+position = Vector2(652, 447)
+
+[node name="c" type="Marker2D" parent="puntos_cliente" unique_id=2067121203]
+position = Vector2(1537, 439)
+
+[node name="Timer" type="Timer" parent="." unique_id=638508356]
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

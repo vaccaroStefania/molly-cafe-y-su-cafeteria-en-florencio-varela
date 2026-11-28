@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://ciypfkh1p0c6d"]
+
+[ext_resource type="Script" uid="uid://hhuur8h6dd42" path="res://escenas/ui/anotador/anotador.gd" id="1_ds4nl"]
+[ext_resource type="Texture2D" uid="uid://chht3nrcydtjn" path="res://diseños/fondos/fondos_cafeteria/anotador 2.png" id="1_e0udo"]
+[ext_resource type="FontFile" uid="uid://qjb7x3nqd5ox" path="res://diseños/ui/IndieFlower-Regular.ttf" id="3_pm8yk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_co5b0"]
+size = Vector2(135, 719)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_vil08"]
+
+[node name="anotador" type="Node2D" unique_id=895395385]
+script = ExtResource("1_ds4nl")
+
+[node name="anotador_area" type="Area2D" parent="." unique_id=270772183]
+
+[node name="base" type="Sprite2D" parent="anotador_area" unique_id=739809867]
+position = Vector2(70, 0)
+scale = Vector2(1.08, 1)
+texture = ExtResource("1_e0udo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="anotador_area" unique_id=1037537312]
+position = Vector2(-163, 2)
+shape = SubResource("RectangleShape2D_co5b0")
+
+[node name="titulo" type="Label" parent="." unique_id=1726152110]
+offset_left = -24.0
+offset_top = -244.0
+offset_right = 218.0
+offset_bottom = -191.0
+rotation = 0.016336808
+theme_override_colors/font_color = Color(0.9254902, 0.1254902, 0.23921569, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.41960785)
+theme_override_colors/font_outline_color = Color(1, 0.34657717, 0.2800086, 1)
+theme_override_constants/line_spacing = 7
+theme_override_constants/paragraph_spacing = 3
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 1
+theme_override_fonts/font = ExtResource("3_pm8yk")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxTexture_vil08")
+text = "	Aún no tienes pedidos"
+
+[node name="contenedor_pedidos" type="VBoxContainer" parent="." unique_id=1545924084]
+offset_left = -51.0
+offset_top = -193.99998
+offset_right = 210.0
+offset_bottom = 108.57091
+rotation = 0.042716745
+
+[connection signal="input_event" from="anotador_area" to="." method="_on_anotador_area_input_event"]

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bk85fw8xn3k38"]
+
+[ext_resource type="Texture2D" uid="uid://bqh3iq645h34x" path="res://diseños/npcs/varelense.png" id="1_7gsr7"]
+[ext_resource type="Script" uid="uid://b6omq4jg4s2uw" path="res://datos/cliente/cliente.gd" id="2_eik8b"]
+
+[node name="cliente" type="Sprite2D" unique_id=1284827751]
+z_index = 2
+texture = ExtResource("1_7gsr7")
+script = ExtResource("2_eik8b")

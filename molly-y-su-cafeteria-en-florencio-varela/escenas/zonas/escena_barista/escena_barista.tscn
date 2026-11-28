@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://7fho403oq4y6"]
+
+[ext_resource type="Texture2D" uid="uid://dpvbj23vk2mox" path="res://diseños/fondos/fondos_cafeteria/mollys mesada barista fondo.jpg" id="1_q663p"]
+[ext_resource type="Script" uid="uid://bqwrh31occc77" path="res://escenas/zonas/escena_barista/escena_barista.gd" id="1_qnny5"]
+[ext_resource type="Texture2D" uid="uid://b0lcyxoshmkxq" path="res://diseños/assets_deco/cafetera.png" id="2_q663p"]
+[ext_resource type="Texture2D" uid="uid://d31spw7wikmy8" path="res://diseños/assets_deco/licuadora.png" id="3_02sdh"]
+[ext_resource type="Texture2D" uid="uid://xc7jbpuikb0q" path="res://diseños/assets_deco/pava.png" id="4_ygwv2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_co5b0"]
+size = Vector2(231.00003, 302)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eob8x"]
+size = Vector2(135, 295)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qcnco"]
+size = Vector2(128, 211)
+
+[node name="escena-barista" type="Node2D" unique_id=1495247837]
+script = ExtResource("1_qnny5")
+
+[node name="fondo" type="Sprite2D" parent="." unique_id=1104556194]
+z_index = 1
+position = Vector2(576, 319.00003)
+scale = Vector2(0.589, 0.41099998)
+texture = ExtResource("1_q663p")
+
+[node name="cafetera_area" type="Area2D" parent="." unique_id=412856913]
+position = Vector2(3.0517578e-05, 0)
+scale = Vector2(0.9999999, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="cafetera_area" unique_id=266939241]
+z_index = 3
+position = Vector2(227.5, 374)
+shape = SubResource("RectangleShape2D_co5b0")
+
+[node name="cafetera" type="Sprite2D" parent="cafetera_area" unique_id=732589568]
+z_index = 2
+position = Vector2(225, 354.99997)
+rotation = 3.1415927
+scale = Vector2(0.72828543, -0.6810888)
+texture = ExtResource("2_q663p")
+
+[node name="licuadora_area" type="Area2D" parent="." unique_id=1327136056]
+
+[node name="licuadora" type="Sprite2D" parent="licuadora_area" unique_id=115428603]
+z_index = 2
+position = Vector2(632, 381)
+scale = Vector2(0.52802753, 0.56154937)
+texture = ExtResource("3_02sdh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="licuadora_area" unique_id=1449646064]
+z_index = 2
+position = Vector2(603.5, 365.5)
+shape = SubResource("RectangleShape2D_eob8x")
+
+[node name="pava_area" type="Area2D" parent="." unique_id=510621848]
+
+[node name="pava" type="Sprite2D" parent="pava_area" unique_id=1318024105]
+z_index = 2
+position = Vector2(973, 389.00003)
+scale = Vector2(0.41065857, 0.50497)
+texture = ExtResource("4_ygwv2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pava_area" unique_id=1293222010]
+z_index = 3
+position = Vector2(949, 408.5)
+shape = SubResource("RectangleShape2D_qcnco")
+
+[connection signal="input_event" from="cafetera_area" to="." method="_on_cafetera_area_input_event"]

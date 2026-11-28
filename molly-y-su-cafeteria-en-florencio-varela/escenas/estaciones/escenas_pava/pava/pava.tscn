@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://yv2fc86eulxh"]
+
+[ext_resource type="Texture2D" uid="uid://cwc4td32es3tb" path="res://diseños/assets_interactivos/pava.png" id="1_e8ah1"]
+
+[node name="pava" type="Node2D" unique_id=2089531508]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1668013194]
+texture = ExtResource("1_e8ah1")

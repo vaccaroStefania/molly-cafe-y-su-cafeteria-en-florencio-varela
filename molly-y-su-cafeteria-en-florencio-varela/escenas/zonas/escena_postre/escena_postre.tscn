@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dvnwg502rpabl"]
+
+[ext_resource type="Texture2D" uid="uid://bslj1kb48vs6u" path="res://diseños/fondos/fondos_cafeteria/vidriera.jpg" id="1_tvcq5"]
+[ext_resource type="Texture2D" uid="uid://dndg4p26lwcpx" path="res://diseños/fondos/fondos_cafeteria/vidrio delantero vidriera.jpg" id="2_suy6c"]
+
+[node name="escena-postre" type="Node2D" unique_id=2057705259]
+
+[node name="fondo" type="Sprite2D" parent="." unique_id=1831819947]
+z_index = 1
+position = Vector2(579, 328)
+scale = Vector2(0.524, 0.411)
+texture = ExtResource("1_tvcq5")
+
+[node name="vidrio" type="Sprite2D" parent="." unique_id=1528038847]
+modulate = Color(0.4862745, 0.9882353, 0.9843137, 0.2784314)
+z_index = 4
+position = Vector2(578, 413)
+scale = Vector2(0.525, 0.325)
+texture = ExtResource("2_suy6c")

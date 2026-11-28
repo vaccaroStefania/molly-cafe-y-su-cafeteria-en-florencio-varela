@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://v4cpqu6vgany"]
+
+[ext_resource type="Texture2D" uid="uid://ca0hs3bekuml5" path="res://diseños/assets_interactivos/licuadora base parte delantera.png" id="1_psguq"]
+[ext_resource type="Texture2D" uid="uid://buyqyu1npxjmg" path="res://diseños/assets_interactivos/tapa licuadora.png" id="2_xso1t"]
+
+[node name="licuadora" type="Node2D" unique_id=548154728]
+
+[node name="licuadora-base" type="Sprite2D" parent="." unique_id=1571044123]
+texture = ExtResource("1_psguq")
+
+[node name="licuadora-tapa" type="Sprite2D" parent="." unique_id=1888614632]
+texture = ExtResource("2_xso1t")

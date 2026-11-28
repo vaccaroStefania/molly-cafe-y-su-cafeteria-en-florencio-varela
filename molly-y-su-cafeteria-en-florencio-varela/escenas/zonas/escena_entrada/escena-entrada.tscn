@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://oau47xssaaah"]
+
+[ext_resource type="Texture2D" uid="uid://ds632hinde0m6" path="res://diseños/fondos/fondos_cafeteria/mesada_cliente.png" id="1_besgt"]
+[ext_resource type="Texture2D" uid="uid://d3xa8xol8ddco" path="res://diseños/fondos/fondos_cafeteria/entrada cafeteria.jpg" id="2_0h2qn"]
+
+[node name="escena-entrada" type="Node2D" unique_id=44766723]
+
+[node name="mesa" type="Sprite2D" parent="." unique_id=1501324850]
+z_index = 3
+position = Vector2(576, 371)
+scale = Vector2(0.5492133, 0.3712286)
+texture = ExtResource("1_besgt")
+
+[node name="fondo" type="Sprite2D" parent="." unique_id=636614846]
+z_index = 1
+position = Vector2(578, 329)
+scale = Vector2(0.535, 0.41)
+texture = ExtResource("2_0h2qn")

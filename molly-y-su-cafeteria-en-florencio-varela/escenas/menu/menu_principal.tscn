@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://dcmw10kk5sav8"]
+
+[ext_resource type="Script" uid="uid://ecimomneieh5" path="res://escenas/menu/menu_principal.gd" id="1_msw0b"]
+[ext_resource type="Texture2D" uid="uid://dn81hv5t8ljrf" path="res://diseños/fondos/fondo_menu/menu mollys cafe.jpg" id="2_msw0b"]
+[ext_resource type="Texture2D" uid="uid://clinknc4uxexc" path="res://diseños/assets_deco/molly logo.png" id="3_msw0b"]
+[ext_resource type="Texture2D" uid="uid://ddxp1k5dvltxb" path="res://diseños/ui/jugar trucho.png" id="4_sk0a6"]
+[ext_resource type="Texture2D" uid="uid://bhk28bentsmjc" path="res://diseños/ui/opciones trucho.png" id="5_xwa0r"]
+[ext_resource type="Texture2D" uid="uid://nl7jbjaf2us5" path="res://diseños/ui/atras trucho.png" id="6_fmjah"]
+
+[node name="menu-principal" type="CanvasLayer" unique_id=1363038886]
+script = ExtResource("1_msw0b")
+
+[node name="menu" type="Control" parent="." unique_id=1006368734]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="fondo" type="TextureRect" parent="menu" unique_id=224418376]
+layout_mode = 0
+offset_right = 1158.0
+offset_bottom = 648.0
+size_flags_horizontal = 6
+size_flags_vertical = 3
+texture = ExtResource("2_msw0b")
+expand_mode = 1
+
+[node name="molly" type="TextureRect" parent="menu" unique_id=823293406]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -548.0
+offset_top = -654.0
+offset_right = 17.0
+grow_horizontal = 0
+grow_vertical = 0
+texture = ExtResource("3_msw0b")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="menu" unique_id=1375176107]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.18
+anchor_right = 0.65900004
+anchor_bottom = 1.19
+offset_left = -0.36001587
+offset_top = 142.0
+offset_right = -0.16802979
+offset_bottom = -0.12005615
+
+[node name="jugar-button" type="TextureButton" parent="menu/VBoxContainer" unique_id=1757187194]
+custom_minimum_size = Vector2(200, 140)
+custom_maximum_size = Vector2(500, 200)
+layout_mode = 2
+size_flags_vertical = 0
+texture_normal = ExtResource("4_sk0a6")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="opciones-button" type="TextureButton" parent="menu/VBoxContainer" unique_id=1556327833]
+custom_minimum_size = Vector2(0, 150)
+custom_maximum_size = Vector2(500, -1)
+layout_mode = 2
+texture_normal = ExtResource("5_xwa0r")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="atras-button" type="TextureButton" parent="menu/VBoxContainer" unique_id=1015551732]
+custom_minimum_size = Vector2(0, 150)
+custom_maximum_size = Vector2(500, -1)
+layout_mode = 2
+texture_normal = ExtResource("6_fmjah")
+ignore_texture_size = true
+stretch_mode = 0
+
+[connection signal="pressed" from="menu/VBoxContainer/jugar-button" to="." method="_on_jugarbutton_pressed"]

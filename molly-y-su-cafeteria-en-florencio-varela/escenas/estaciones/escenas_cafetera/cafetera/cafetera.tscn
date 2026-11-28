@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://sipqqyf0cgah"]
+
+[ext_resource type="Texture2D" uid="uid://110eu28kiths" path="res://diseños/assets_interactivos/cafera base.png" id="1_fcx18"]
+[ext_resource type="Texture2D" uid="uid://daodj1wfbduyj" path="res://diseños/assets_interactivos/portafiltro base.png" id="2_adx2e"]
+
+[node name="cafetera" type="Node2D" unique_id=1490018594]
+
+[node name="cafetera_base" type="Sprite2D" parent="." unique_id=863086458]
+texture = ExtResource("1_fcx18")
+
+[node name="portafiltro" type="Sprite2D" parent="." unique_id=820013191]
+texture = ExtResource("2_adx2e")
